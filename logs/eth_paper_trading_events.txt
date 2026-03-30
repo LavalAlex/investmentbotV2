@@ -1,0 +1,15 @@
+[2026-03-26 12:03:13 UTC] [START] ETH paper trading started. initial_equity=100.00 USD | symbol=ETH/USDT | TF=15m | filters=exp001+002+003+004+005+006+008
+[2026-03-26 12:03:37 UTC] [STOP]  ETH paper monitor stopped by user.
+[2026-03-26 12:25:39 UTC] [START] ETH paper trading started. initial_equity=100.00 USD | symbol=ETH/USDT | TF=15m | filters=exp001+002+003+004+005+006+008
+[2026-03-26 15:30:24 UTC] [BLOCK] SELL blocked — 1h EMA50 slope too steep (-0.970% < -0.5%) | 2026-03-26T15:15:00+00:00
+[2026-03-26 18:00:28 UTC] [BLOCK] SELL blocked — 1h EMA50 slope too steep (-1.093% < -0.5%) | 2026-03-26T17:45:00+00:00
+[2026-03-27 04:15:46 UTC] [BLOCK] SELL blocked — 1h EMA50 slope too steep (-0.983% < -0.5%) | 2026-03-27T04:00:00+00:00
+[2026-03-27 08:45:35 UTC] [BLOCK] SELL blocked — 1h EMA50 slope too steep (-0.819% < -0.5%) | 2026-03-27T08:30:00+00:00
+[2026-03-27 14:15:41 UTC] [BLOCK] SELL blocked — 1h price overextended below EMA200 (-7.4% < -6.0%) | 2026-03-27T14:00:00+00:00
+[2026-03-27 14:45:11 UTC] [BLOCK] SELL blocked — 1h price overextended below EMA200 (-7.4% < -6.0%) | 2026-03-27T14:30:00+00:00
+[2026-03-28 23:30:14 UTC] [BLOCK] SELL blocked — 1h RSI14 too high for SHORT (49.3 >= 40) | 2026-03-28T23:15:00+00:00
+[2026-03-29 09:45:54 UTC] [BLOCK] SELL blocked — 1h RSI14 too high for SHORT (46.2 >= 40) | 2026-03-29T09:30:00+00:00
+[2026-03-29 13:15:50 UTC] [BLOCK] SELL blocked — 1h RSI14 too high for SHORT (45.9 >= 40) | 2026-03-29T13:00:00+00:00
+[2026-03-29 14:00:28 UTC] [BLOCK] SELL blocked — 1h RSI14 too high for SHORT (45.9 >= 40) | 2026-03-29T13:45:00+00:00
+[2026-03-29 18:01:16 UTC] [WARN]  Empty 15m response — skipping cycle
+[2026-03-30 00:01:02 UTC] [STOP]  ETH paper monitor stopped by user.

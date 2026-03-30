@@ -1,0 +1,45 @@
+[2026-03-24 14:00:58 UTC] [START] Paper trading started. initial_equity=100.00 USD | symbol=BTC/USDT | TF=15m | regime_filter=ON
+[2026-03-24 16:25:17 UTC] [WARN]  Empty 15m response — skipping cycle
+[2026-03-24 16:38:48 UTC] [WARN]  Empty 15m response — skipping cycle
+[2026-03-25 00:45:25 UTC] [SIGNAL] BUY → pending LONG entry on next candle | conf=HIGH | Bullish confluence across 4 factors with high confidence. Hard filters passed. Soft filter
+[2026-03-25 01:00:48 UTC] [OPEN]  LONG  | entry=  70923.90 | sl=  70498.36 | tp=  71774.99 | equity=100.0000 USD | id=PT-0001
+[2026-03-25 01:00:48 UTC] [UPDATE] LONG  | entry=  70923.90 | price=  70840.75 | pnl=-0.12% | MFE=0.10% | MAE=0.19% | TP_progress=8% | SL_progress=31%
+[2026-03-25 01:15:10 UTC] [UPDATE] LONG  | entry=  70923.90 | price=  70803.63 | pnl=-0.17% | MFE=0.10% | MAE=0.30% | TP_progress=8% | SL_progress=50%
+[2026-03-25 01:30:35 UTC] [UPDATE] LONG  | entry=  70923.90 | price=  70763.47 | pnl=-0.23% | MFE=0.10% | MAE=0.33% | TP_progress=8% | SL_progress=55%
+[2026-03-25 01:45:56 UTC] [UPDATE] LONG  | entry=  70923.90 | price=  70738.50 | pnl=-0.26% | MFE=0.10% | MAE=0.41% | TP_progress=8% | SL_progress=69%
+[2026-03-25 02:00:16 UTC] [UPDATE] LONG  | entry=  70923.90 | price=  70677.18 | pnl=-0.35% | MFE=0.10% | MAE=0.41% | TP_progress=8% | SL_progress=69%
+[2026-03-25 02:15:35 UTC] [UPDATE] LONG  | entry=  70923.90 | price=  70609.08 | pnl=-0.44% | MFE=0.10% | MAE=0.53% | TP_progress=8% | SL_progress=88%
+[2026-03-25 02:31:00 UTC] [UPDATE] LONG  | entry=  70923.90 | price=  70595.04 | pnl=-0.46% | MFE=0.10% | MAE=0.55% | TP_progress=8% | SL_progress=92%
+[2026-03-25 02:45:24 UTC] [UPDATE] LONG  | entry=  70923.90 | price=  70695.96 | pnl=-0.32% | MFE=0.10% | MAE=0.57% | TP_progress=8% | SL_progress=95%
+[2026-03-25 03:00:50 UTC] [CLOSE] LONG  | entry=  70923.90 | exit=  70498.36 | reason=STOP_LOSS       | LOSS | net= -0.8000 USD (-0.8000%) | equity=99.2000 USD | MFE=0.10% | MAE=0.61%
+[2026-03-25 04:30:15 UTC] [SIGNAL] BUY → pending LONG entry on next candle | conf=HIGH | Bullish confluence across 4 factors with high confidence. Hard filters passed. Soft filter
+[2026-03-25 04:45:50 UTC] [OPEN]  LONG  | entry=  70865.74 | sl=  70440.55 | tp=  71716.13 | equity=99.2000 USD | id=PT-0002
+[2026-03-25 04:45:50 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  70769.20 | pnl=-0.14% | MFE=0.03% | MAE=0.20% | TP_progress=2% | SL_progress=33%
+[2026-03-25 05:00:15 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  70968.64 | pnl=+0.15% | MFE=0.16% | MAE=0.20% | TP_progress=13% | SL_progress=33%
+[2026-03-25 05:15:40 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71245.33 | pnl=+0.54% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 05:30:03 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71198.74 | pnl=+0.47% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 05:45:28 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71220.93 | pnl=+0.50% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 06:00:53 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71117.66 | pnl=+0.36% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 06:15:16 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71076.02 | pnl=+0.30% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 06:30:39 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71234.41 | pnl=+0.52% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 06:45:06 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71201.00 | pnl=+0.47% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 07:00:31 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  70991.83 | pnl=+0.18% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 07:15:55 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71142.98 | pnl=+0.39% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 07:30:19 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71069.56 | pnl=+0.29% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 07:45:45 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71056.76 | pnl=+0.27% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 08:00:08 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  70926.88 | pnl=+0.09% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 08:15:36 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  70811.41 | pnl=-0.08% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 08:31:04 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71192.19 | pnl=+0.46% | MFE=0.68% | MAE=0.20% | TP_progress=56% | SL_progress=33%
+[2026-03-25 08:45:27 UTC] [BE]    LONG  | break-even activated at 70865.74
+[2026-03-25 08:45:27 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71478.32 | pnl=+0.86% | MFE=0.90% | MAE=0.20% | TP_progress=75% | SL_progress=33%
+[2026-03-25 09:00:51 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71248.39 | pnl=+0.54% | MFE=0.90% | MAE=0.20% | TP_progress=75% | SL_progress=33%
+[2026-03-25 09:15:15 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71334.03 | pnl=+0.66% | MFE=0.90% | MAE=0.20% | TP_progress=75% | SL_progress=33%
+[2026-03-25 09:30:39 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71268.20 | pnl=+0.57% | MFE=0.90% | MAE=0.20% | TP_progress=75% | SL_progress=33%
+[2026-03-25 09:45:03 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71263.02 | pnl=+0.56% | MFE=0.90% | MAE=0.20% | TP_progress=75% | SL_progress=33%
+[2026-03-25 10:00:31 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71345.91 | pnl=+0.68% | MFE=0.90% | MAE=0.20% | TP_progress=75% | SL_progress=33%
+[2026-03-25 10:15:58 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71420.00 | pnl=+0.78% | MFE=0.90% | MAE=0.20% | TP_progress=75% | SL_progress=33%
+[2026-03-25 10:30:25 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71405.92 | pnl=+0.76% | MFE=0.90% | MAE=0.20% | TP_progress=75% | SL_progress=33%
+[2026-03-25 10:45:50 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71436.31 | pnl=+0.81% | MFE=0.90% | MAE=0.20% | TP_progress=75% | SL_progress=33%
+[2026-03-25 11:00:13 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71501.39 | pnl=+0.90% | MFE=1.10% | MAE=0.20% | TP_progress=91% | SL_progress=33%
+[2026-03-25 11:15:37 UTC] [UPDATE] LONG  | entry=  70865.74 | price=  71599.09 | pnl=+1.03% | MFE=1.10% | MAE=0.20% | TP_progress=91% | SL_progress=33%
+[2026-03-25 11:31:02 UTC] [CLOSE] LONG  | entry=  70865.74 | exit=  71716.13 | reason=TAKE_PROFIT     | WIN  | net= +0.9920 USD (+1.0000%) | equity=100.1920 USD | MFE=1.50% | MAE=0.20%

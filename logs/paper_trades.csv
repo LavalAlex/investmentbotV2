@@ -1,0 +1,3 @@
+trade_id,opened_at,closed_at,side,entry_price,exit_price,stop_loss_price,take_profit_price,break_even_triggered,exit_reason,gross_pnl_pct,net_pnl_pct,gross_pnl_usd,net_pnl_usd,entry_fee_usd,exit_fee_usd,equity_before,equity_after,mfe_pct,mae_pct,tp_progress_max,sl_progress_max
+PT-0001,2026-03-25T00:45:00+00:00,2026-03-25T02:45:00+00:00,LONG,70923.9,70498.36,70498.36,71774.99,False,STOP_LOSS,-0.6,-0.8,-0.6,-0.8,0.1,0.1,100.0,99.2,0.1007,0.6107,8.4,100.0
+PT-0002,2026-03-25T04:30:00+00:00,2026-03-25T11:15:00+00:00,LONG,70865.74,71716.13,70440.55,71716.13,True,TAKE_PROFIT,1.2,1.0,1.1904,0.992,0.0992,0.0992,99.2,100.192,1.5039,0.1969,100.0,32.8
